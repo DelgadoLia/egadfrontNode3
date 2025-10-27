@@ -22,12 +22,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const login = document.getElementById("login").value;
       const contrasena = document.getElementById("password").value;
-
-
-
       
       try {
         const res = await fetch("https://egadbacknode3.onrender.com/api/login", {
+
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ cuenta: login, contrasena })
